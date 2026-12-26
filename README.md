@@ -64,7 +64,7 @@ Each department stores records as nested Python lists. The product ID connects t
 
 | List | Example record | Fields in order |
 | --- | --- | --- |
-| `employees_db` | `["E01", "Arjun", 35000]` | Employee ID, name, salary |
+| `employees_db` | `["E01", "Aarav Annop Mohan", 35000]` | Employee ID, name, salary |
 | `products_db` | `["P01", "Chicken Zinger Burger", 199, 30]` | Product ID, name, price, stock |
 | `sales_db` | `[1, "P01", 2, 398]` | Sale ID, product ID, quantity, bill total |
 | `expenses_db` | `["Electricity", 1200]` | Description, amount |
