@@ -13,6 +13,9 @@ Abhishek J Nair and Niranjan Prakash · 2026–27
 
 [Quick start](#quick-start) · [Departments](#departments) · [Walkthrough](#terminal-walkthrough) · [Lists](#how-the-lists-work) · [Tests](#test-results) · [Source](#source-code)
 
+
+**[Download the 10-page project report (PDF)](KFC-CMS-10-Pages.pdf)** — terminal outputs, complete source code, and Python concepts.
+
 </div>
 
 A restaurant starts with 30 burgers at ₹199 each. A customer orders two. The cashier needs a bill for **₹398**, the kitchen needs to know there are **28 burgers left**, and the manager needs the sale in the financial report. We built a Python program that does all three when the cashier enters a product ID and a quantity.
